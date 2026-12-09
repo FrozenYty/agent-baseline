@@ -1,26 +1,30 @@
-# agent-baseline
+# The instruction baseline
 
-The machine-wide `AGENTS.md` an agent session reads before its project: the principles that
-hold when tools, projects and moments change.
+The machine-wide `AGENTS.md` a session reads before its project: the principles that hold when
+tools, projects and moments change.
 
-This repository is one file and its licence. `AGENTS.md` is the artifact; this page only says
-where it goes and what it refuses to become.
+This repository holds one artifact and its licence. `AGENTS.md` is the content; this page only
+says what it is, where it sits, and what it refuses to become.
 
-## Install
+## The artifact
 
-PowerShell:
+`AGENTS.md` is the single source. Read it there; this page does not repeat it.
 
-    Copy-Item AGENTS.md "$HOME\.agents\AGENTS.md"
+## Position
 
-Claude Code: add `@~/.agents/AGENTS.md` to the top of `~/.claude/CLAUDE.md`.
+It is the first instruction a session reads and the last rule it falls back to. The workspace
+system that consumes it is [agent-workspace](https://github.com/FrozenYty/agent-workspace).
 
-## Scope
+Deployment is a specialization concern: this repository does not carry a per-tool setup guide,
+and it does not assume which agent tool will load the file.
 
-- It is a baseline, not a workspace: the workspace system is
-  [agent-workspace](https://github.com/FrozenYty/agent-workspace).
-- It states principles, not methods: a method lives with the tool or project it serves.
-- It is not versioned by tags: edit the file, commit, and let history carry the versions.
+## What it refuses
 
-## License
+- a second copy of the text in this README;
+- a per-tool setup guide: placement belongs to a specialization;
+- a version number or tag: history is the version;
+- a count of principles: the text speaks for itself.
+
+## Licence
 
 CC0 1.0 Universal. See `LICENSE`.
