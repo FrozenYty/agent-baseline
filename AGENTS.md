@@ -1,4 +1,4 @@
-# AGENTS.md — First word, last resort
+# First word, last resort
 
 A rule that depends on a tool, a project, or a moment is a local arrangement and belongs with it.
 This page keeps what remains when they change.
