@@ -1,4 +1,4 @@
-# The instruction baseline
+# What remains when the specifics change
 
 The machine-wide `AGENTS.md` a session reads before its project: the principles that hold when
 tools, projects and moments change.
